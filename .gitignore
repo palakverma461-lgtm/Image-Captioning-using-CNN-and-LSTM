@@ -2,4 +2,4 @@ venv/
 __pycache__/
 data/flickr8k/
 data/features.pkl
-*.pyc
+*.pycdata/vit_features.npy
