@@ -20,7 +20,7 @@ vocab_size = data["vocab_size"]
 max_length = data["max_length"]
 unk = word_to_idx["unk"]
 
-# ---------- STEP 1: Split data (train / validation / test) ----------
+ ----------
 image_names = sorted(captions.keys())
 random.seed(42)
 random.shuffle(image_names)
@@ -34,7 +34,7 @@ print("Train:", len(train_imgs), "Val:", len(val_imgs), "Test:", len(test_imgs))
 with open(os.path.join("data", "split.pkl"), "wb") as f:
     pickle.dump({"train": train_imgs, "val": val_imgs, "test": test_imgs}, f)
 
-# Data generator: creates (image features + words so far) -> next word
+
 def data_generator(img_list, shuffle):
     def gen():
         names = list(img_list)
