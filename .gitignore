@@ -5,3 +5,5 @@ data/features.pkl
 data/features_vgg16.pkl
 data/vit_features.npy
 *.pyc
+extract_features_vgg16.py
+models/caption_model_vgg16.keras
